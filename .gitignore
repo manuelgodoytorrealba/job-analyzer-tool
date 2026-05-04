@@ -1,0 +1,29 @@
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🧪 Entornos virtuales
+.venv/
+venv/
+env/
+
+# 📦 Base de datos
+*.db
+*.sqlite3
+
+# 🔐 Variables de entorno
+.env
+
+# 🧾 Logs
+*.log
+
+# 🖥️ VSCode
+.vscode/
+
+# 🍎 macOS
+.DS_Store
+
+# 🧠 Caché Python avanzada
+*.cpython-*
